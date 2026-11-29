@@ -13,7 +13,7 @@ public class MariaDbConnection {
             // connect if necessary
             try {
                 conn = DriverManager.getConnection(
-                        "jdbc:mariadb://localhost:3306/company?user=appuser&password=123pass");
+                        "jdbc:mariadb://localhost:3306/currencies?user=appuser&password=123pass");
             } catch (SQLException e) {
                 System.out.println("Connection failed.");
                 e.printStackTrace();
