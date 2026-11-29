@@ -41,6 +41,10 @@ public class CurrencyView extends Application{
         to.getItems().addAll(controller.getCurrencyShortName());
         to.setValue("USD");
 
+        if (controller.getCurrencyShortName().length == 0) {
+            result.setText("Database not available");
+        }
+
         grid.setHgap(10);
         grid.setVgap(5);
         grid.setPadding(insets);
