@@ -3,5 +3,7 @@
   <component name="SqlDialectMappings">
     <file url="file://$PROJECT_DIR$/Module-7-2/src/main/currenciesdb.sql" dialect="GenericSQL" />
     <file url="file://$PROJECT_DIR$/Module-7-2/src/main/queries.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/Module-7-3/src/main/currenciesdb.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/Module-7-3/src/main/queries.sql" dialect="GenericSQL" />
   </component>
 </project>

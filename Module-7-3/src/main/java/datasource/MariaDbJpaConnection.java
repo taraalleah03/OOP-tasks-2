@@ -8,11 +8,10 @@ public class MariaDbJpaConnection {
     private static EntityManager em = null;
 
     public static EntityManager getInstance() {
-        // you need to add synchronization if you run in a multi-threaded environment
 
         if (em==null) {
             if (emf==null) {
-                emf = Persistence.createEntityManagerFactory("CompanyMariaDbUnit");
+                emf = Persistence.createEntityManagerFactory("CurrencyMariaDb");
             }
             em = emf.createEntityManager();
         }
